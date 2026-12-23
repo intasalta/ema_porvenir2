@@ -8125,20 +8125,20 @@
     "hora_max": "16:05",
     "temp_min": 29.7,
     "hora_min": "06:25",
-    "hum_media": 42.5,
+    "hum_media": 42.3,
     "hum_max": 56.0,
     "hum_min": 27.0,
-    "presion_med": 950.1,
+    "presion_med": 950.0,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 868.0,
-    "et_mm": 4.67,
+    "et_mm": 4.68,
     "viento_med": 10.9,
     "rafaga_max": 46.0,
     "hora_rafaga": "17:40",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 14.9,
-    "registros": 213
+    "grados_frio": 15.1,
+    "registros": 216
   }
 ]
