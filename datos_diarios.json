@@ -8131,14 +8131,14 @@
     "presion_med": 951.8,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 445.0,
-    "et_mm": 0.4,
-    "viento_med": 8.7,
+    "rad_solar_max": 505.0,
+    "et_mm": 0.48,
+    "viento_med": 8.8,
     "rafaga_max": 31.4,
     "hora_rafaga": "08:10",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 5.6,
-    "registros": 116
+    "grados_frio": 5.7,
+    "registros": 119
   }
 ]
