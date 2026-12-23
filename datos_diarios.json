@@ -8128,17 +8128,17 @@
     "hum_media": 48.5,
     "hum_max": 56.0,
     "hum_min": 38.0,
-    "presion_med": 951.8,
+    "presion_med": 951.7,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 532.0,
-    "et_mm": 0.58,
-    "viento_med": 8.8,
+    "rad_solar_max": 582.0,
+    "et_mm": 0.69,
+    "viento_med": 8.9,
     "rafaga_max": 31.4,
     "hora_rafaga": "08:10",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 5.9,
-    "registros": 122
+    "grados_frio": 6.1,
+    "registros": 125
   }
 ]
