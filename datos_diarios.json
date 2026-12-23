@@ -8105,7 +8105,7 @@
     "hum_media": 43.1,
     "hum_max": 66.0,
     "hum_min": 24.0,
-    "presion_med": 951.8,
+    "presion_med": 951.9,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 876.0,
@@ -8115,8 +8115,8 @@
     "hora_rafaga": "14:55",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 17.7,
-    "registros": 284
+    "grados_frio": 17.9,
+    "registros": 288
   },
   {
     "fecha": "2026-12-23",
