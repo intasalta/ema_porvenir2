@@ -8133,12 +8133,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 868.0,
     "et_mm": 4.68,
-    "viento_med": 10.1,
+    "viento_med": 10.0,
     "rafaga_max": 46.0,
     "hora_rafaga": "17:40",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 18.2,
-    "registros": 261
+    "grados_frio": 18.4,
+    "registros": 264
   }
 ]
