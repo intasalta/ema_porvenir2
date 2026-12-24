@@ -8151,17 +8151,17 @@
     "hum_media": 49.7,
     "hum_max": 58.0,
     "hum_min": 39.0,
-    "presion_med": 950.8,
+    "presion_med": 950.9,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 386.0,
-    "et_mm": 0.31,
+    "rad_solar_max": 437.0,
+    "et_mm": 0.39,
     "viento_med": 6.1,
     "rafaga_max": 20.1,
     "hora_rafaga": "01:05",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 5.4,
-    "registros": 113
+    "grados_frio": 5.5,
+    "registros": 116
   }
 ]
