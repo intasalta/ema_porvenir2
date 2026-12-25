@@ -8171,20 +8171,20 @@
     "hora_max": "00:00",
     "temp_min": 27.0,
     "hora_min": "04:40",
-    "hum_media": 74.6,
+    "hum_media": 74.5,
     "hum_max": 79.0,
     "hum_min": 46.0,
-    "presion_med": 954.8,
+    "presion_med": 954.7,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 97.0,
-    "et_mm": 0.04,
-    "viento_med": 5.4,
+    "rad_solar_max": 110.0,
+    "et_mm": 0.06,
+    "viento_med": 5.3,
     "rafaga_max": 38.5,
     "hora_rafaga": "00:35",
     "dir_dom": "SW",
     "grados_calor": 0.0,
-    "grados_frio": 3.4,
-    "registros": 95
+    "grados_frio": 3.5,
+    "registros": 98
   }
 ]
