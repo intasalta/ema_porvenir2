@@ -8177,14 +8177,14 @@
     "presion_med": 954.8,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 69.0,
-    "et_mm": 0.03,
+    "rad_solar_max": 97.0,
+    "et_mm": 0.04,
     "viento_med": 5.4,
     "rafaga_max": 38.5,
     "hora_rafaga": "00:35",
     "dir_dom": "SW",
     "grados_calor": 0.0,
-    "grados_frio": 3.3,
-    "registros": 92
+    "grados_frio": 3.4,
+    "registros": 95
   }
 ]
