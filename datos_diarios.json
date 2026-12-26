@@ -8171,7 +8171,7 @@
     "hora_max": "17:20",
     "temp_min": 27.0,
     "hora_min": "04:40",
-    "hum_media": 52.6,
+    "hum_media": 52.4,
     "hum_max": 79.0,
     "hum_min": 30.0,
     "presion_med": 950.8,
@@ -8184,7 +8184,7 @@
     "hora_rafaga": "16:35",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 16.0,
-    "registros": 272
+    "grados_frio": 16.2,
+    "registros": 275
   }
 ]
