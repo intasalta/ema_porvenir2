@@ -8213,8 +8213,8 @@
   {
     "fecha": "2026-12-27",
     "temp_media": 20.4,
-    "temp_max": 20.7,
-    "hora_max": "02:55",
+    "temp_max": 20.8,
+    "hora_max": "07:30",
     "temp_min": 19.9,
     "hora_min": "00:20",
     "hum_media": 78.9,
@@ -8223,7 +8223,7 @@
     "presion_med": 967.3,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 24.0,
+    "rad_solar_max": 37.0,
     "et_mm": 0.01,
     "viento_med": 0.0,
     "rafaga_max": 3.5,
@@ -8231,6 +8231,6 @@
     "dir_dom": "WSW",
     "grados_calor": 0.0,
     "grados_frio": 0.7,
-    "registros": 89
+    "registros": 92
   }
 ]
