@@ -8223,7 +8223,7 @@
     "presion_med": 967.2,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 2.0,
+    "rad_solar_max": 9.0,
     "et_mm": 0.0,
     "viento_med": 0.0,
     "rafaga_max": 3.5,
@@ -8231,6 +8231,6 @@
     "dir_dom": "WSW",
     "grados_calor": 0.0,
     "grados_frio": 0.6,
-    "registros": 80
+    "registros": 83
   }
 ]
