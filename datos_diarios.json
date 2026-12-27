@@ -8213,11 +8213,11 @@
   {
     "fecha": "2026-12-27",
     "temp_media": 20.3,
-    "temp_max": 20.6,
-    "hora_max": "01:45",
+    "temp_max": 20.7,
+    "hora_max": "02:55",
     "temp_min": 19.9,
     "hora_min": "00:20",
-    "hum_media": 79.3,
+    "hum_media": 79.2,
     "hum_max": 82.0,
     "hum_min": 76.0,
     "presion_med": 967.5,
@@ -8230,7 +8230,7 @@
     "hora_rafaga": "02:20",
     "dir_dom": "WSW",
     "grados_calor": 0.0,
-    "grados_frio": 0.2,
-    "registros": 35
+    "grados_frio": 0.3,
+    "registros": 38
   }
 ]
