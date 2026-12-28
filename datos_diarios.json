@@ -8217,7 +8217,7 @@
     "hora_max": "14:15",
     "temp_min": 19.9,
     "hora_min": "00:20",
-    "hum_media": 59.2,
+    "hum_media": 59.4,
     "hum_max": 82.0,
     "hum_min": 30.0,
     "presion_med": 966.3,
@@ -8231,19 +8231,19 @@
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 5.9,
-    "registros": 284
+    "registros": 288
   },
   {
     "fecha": "2026-12-28",
     "temp_media": 22.5,
     "temp_max": 23.3,
     "hora_max": "00:00",
-    "temp_min": 21.9,
-    "hora_min": "04:20",
+    "temp_min": 21.8,
+    "hora_min": "04:40",
     "hum_media": 76.4,
     "hum_max": 80.0,
     "hum_min": 72.0,
-    "presion_med": 963.9,
+    "presion_med": 963.8,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -8254,6 +8254,6 @@
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 0.8,
-    "registros": 56
+    "registros": 58
   }
 ]
