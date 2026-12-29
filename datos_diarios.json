@@ -8266,17 +8266,17 @@
     "hum_media": 76.5,
     "hum_max": 80.0,
     "hum_min": 70.0,
-    "presion_med": 957.3,
+    "presion_med": 957.2,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 34.0,
+    "rad_solar_max": 50.0,
     "et_mm": 0.01,
     "viento_med": 0.0,
     "rafaga_max": 3.5,
     "hora_rafaga": "04:25",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 1.5,
-    "registros": 86
+    "grados_frio": 1.6,
+    "registros": 89
   }
 ]
