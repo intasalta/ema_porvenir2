@@ -8243,7 +8243,7 @@
     "hum_media": 54.8,
     "hum_max": 80.0,
     "hum_min": 35.0,
-    "presion_med": 961.2,
+    "presion_med": 961.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 993.0,
@@ -8253,7 +8253,7 @@
     "hora_rafaga": "12:25",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 8.2,
-    "registros": 261
+    "grados_frio": 8.3,
+    "registros": 264
   }
 ]
