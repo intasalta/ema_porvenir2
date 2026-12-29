@@ -8240,7 +8240,7 @@
     "hora_max": "16:50",
     "temp_min": 21.7,
     "hora_min": "05:10",
-    "hum_media": 55.1,
+    "hum_media": 55.2,
     "hum_max": 80.0,
     "hum_min": 35.0,
     "presion_med": 961.0,
@@ -8254,6 +8254,6 @@
     "dir_dom": "NE",
     "grados_calor": 0.0,
     "grados_frio": 8.6,
-    "registros": 273
+    "registros": 276
   }
 ]
