@@ -8263,7 +8263,7 @@
     "hora_max": "15:55",
     "temp_min": 22.8,
     "hora_min": "02:30",
-    "hum_media": 60.3,
+    "hum_media": 60.5,
     "hum_max": 80.0,
     "hum_min": 42.0,
     "presion_med": 955.2,
@@ -8271,12 +8271,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1102.0,
     "et_mm": 4.32,
-    "viento_med": 3.4,
+    "viento_med": 3.5,
     "rafaga_max": 25.6,
     "hora_rafaga": "09:40",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 9.6,
-    "registros": 241
+    "grados_frio": 9.7,
+    "registros": 244
   }
 ]
