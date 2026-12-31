@@ -8289,17 +8289,17 @@
     "hum_media": 69.4,
     "hum_max": 91.0,
     "hum_min": 49.0,
-    "presion_med": 958.5,
+    "presion_med": 958.7,
     "lluvia_mm": 3.4,
     "lluvia_max_intensidad": 20.4,
     "rad_solar_max": 1068.0,
     "et_mm": 2.72,
-    "viento_med": 6.4,
+    "viento_med": 6.3,
     "rafaga_max": 51.5,
     "hora_rafaga": "12:25",
     "dir_dom": "SW",
     "grados_calor": 0.0,
-    "grados_frio": 7.8,
-    "registros": 269
+    "grados_frio": 7.9,
+    "registros": 272
   }
 ]
