@@ -8312,7 +8312,7 @@
     "hum_media": 82.4,
     "hum_max": 85.0,
     "hum_min": 79.0,
-    "presion_med": 969.5,
+    "presion_med": 969.4,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -8323,6 +8323,6 @@
     "dir_dom": "SSW",
     "grados_calor": 0.0,
     "grados_frio": 0.6,
-    "registros": 44
+    "registros": 47
   }
 ]
