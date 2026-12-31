@@ -8309,7 +8309,7 @@
     "hora_max": "17:25",
     "temp_min": 20.3,
     "hora_min": "07:40",
-    "hum_media": 67.4,
+    "hum_media": 67.2,
     "hum_max": 87.0,
     "hum_min": 40.0,
     "presion_med": 969.1,
@@ -8322,7 +8322,7 @@
     "hora_rafaga": "16:55",
     "dir_dom": "S",
     "grados_calor": 0.0,
-    "grados_frio": 5.2,
-    "registros": 245
+    "grados_frio": 5.3,
+    "registros": 248
   }
 ]
