@@ -8307,22 +8307,22 @@
     "temp_media": 21.7,
     "temp_max": 22.6,
     "hora_max": "00:10",
-    "temp_min": 21.0,
-    "hora_min": "06:35",
+    "temp_min": 20.9,
+    "hora_min": "06:50",
     "hum_media": 83.2,
     "hum_max": 87.0,
     "hum_min": 79.0,
     "presion_med": 969.6,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 2.0,
+    "rad_solar_max": 4.0,
     "et_mm": 0.0,
     "viento_med": 0.7,
     "rafaga_max": 14.8,
     "hora_rafaga": "05:05",
     "dir_dom": "SSW",
     "grados_calor": 0.0,
-    "grados_frio": 0.9,
-    "registros": 80
+    "grados_frio": 1.0,
+    "registros": 83
   }
 ]
