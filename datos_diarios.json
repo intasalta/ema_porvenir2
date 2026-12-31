@@ -8307,10 +8307,10 @@
     "temp_media": 21.9,
     "temp_max": 22.6,
     "hora_max": "00:10",
-    "temp_min": 21.5,
-    "hora_min": "03:00",
-    "hum_media": 82.7,
-    "hum_max": 85.0,
+    "temp_min": 21.3,
+    "hora_min": "04:35",
+    "hum_media": 82.9,
+    "hum_max": 87.0,
     "hum_min": 79.0,
     "presion_med": 969.4,
     "lluvia_mm": 0.0,
@@ -8323,6 +8323,6 @@
     "dir_dom": "SSW",
     "grados_calor": 0.0,
     "grados_frio": 0.7,
-    "registros": 53
+    "registros": 56
   }
 ]
