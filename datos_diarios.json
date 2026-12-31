@@ -8307,9 +8307,9 @@
     "temp_media": 22.1,
     "temp_max": 22.6,
     "hora_max": "00:10",
-    "temp_min": 21.7,
-    "hora_min": "01:45",
-    "hum_media": 81.3,
+    "temp_min": 21.6,
+    "hora_min": "02:20",
+    "hum_media": 81.4,
     "hum_max": 84.0,
     "hum_min": 79.0,
     "presion_med": 969.6,
@@ -8322,7 +8322,7 @@
     "hora_rafaga": "00:00",
     "dir_dom": "SSW",
     "grados_calor": 0.0,
-    "grados_frio": 0.3,
-    "registros": 26
+    "grados_frio": 0.4,
+    "registros": 29
   }
 ]
