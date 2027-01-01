@@ -8335,17 +8335,17 @@
     "hum_media": 77.0,
     "hum_max": 86.0,
     "hum_min": 65.0,
-    "presion_med": 966.7,
+    "presion_med": 966.8,
     "lluvia_mm": 0.2,
     "lluvia_max_intensidad": 1.2,
-    "rad_solar_max": 254.0,
-    "et_mm": 0.11,
-    "viento_med": 2.3,
+    "rad_solar_max": 270.0,
+    "et_mm": 0.16,
+    "viento_med": 2.5,
     "rafaga_max": 20.1,
     "hora_rafaga": "08:15",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 1.6,
-    "registros": 101
+    "grados_frio": 1.7,
+    "registros": 104
   }
 ]
