@@ -8328,24 +8328,24 @@
   {
     "fecha": "2027-01-01",
     "temp_media": 23.2,
-    "temp_max": 25.6,
-    "hora_max": "09:05",
+    "temp_max": 26.4,
+    "hora_max": "09:20",
     "temp_min": 21.2,
     "hora_min": "04:00",
-    "hum_media": 76.9,
+    "hum_media": 76.7,
     "hum_max": 86.0,
     "hum_min": 65.0,
-    "presion_med": 966.8,
+    "presion_med": 966.9,
     "lluvia_mm": 0.2,
     "lluvia_max_intensidad": 1.2,
-    "rad_solar_max": 340.0,
-    "et_mm": 0.26,
-    "viento_med": 2.8,
+    "rad_solar_max": 437.0,
+    "et_mm": 0.34,
+    "viento_med": 2.9,
     "rafaga_max": 21.9,
     "hora_rafaga": "08:50",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
     "grados_frio": 1.9,
-    "registros": 110
+    "registros": 113
   }
 ]
