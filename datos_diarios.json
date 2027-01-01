@@ -8327,15 +8327,15 @@
   },
   {
     "fecha": "2027-01-01",
-    "temp_media": 23.9,
+    "temp_media": 23.8,
     "temp_max": 24.7,
     "hora_max": "00:50",
-    "temp_min": 22.9,
-    "hora_min": "00:00",
-    "hum_media": 70.2,
+    "temp_min": 22.8,
+    "hora_min": "03:05",
+    "hum_media": 70.6,
     "hum_max": 77.0,
     "hum_min": 65.0,
-    "presion_med": 966.7,
+    "presion_med": 966.6,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -8346,6 +8346,6 @@
     "dir_dom": "ENE",
     "grados_calor": 0.0,
     "grados_frio": 0.7,
-    "registros": 35
+    "registros": 38
   }
 ]
