@@ -8332,20 +8332,20 @@
     "hora_max": "00:50",
     "temp_min": 22.9,
     "hora_min": "00:00",
-    "hum_media": 71.3,
+    "hum_media": 71.4,
     "hum_max": 77.0,
     "hum_min": 66.0,
-    "presion_med": 967.0,
+    "presion_med": 966.9,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
     "et_mm": 0.0,
-    "viento_med": 0.6,
+    "viento_med": 0.5,
     "rafaga_max": 7.2,
     "hora_rafaga": "00:00",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
     "grados_frio": 0.3,
-    "registros": 14
+    "registros": 17
   }
 ]
