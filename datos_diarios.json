@@ -8327,12 +8327,12 @@
   },
   {
     "fecha": "2027-01-01",
-    "temp_media": 24.0,
+    "temp_media": 23.9,
     "temp_max": 24.7,
     "hora_max": "00:50",
     "temp_min": 22.9,
     "hora_min": "00:00",
-    "hum_media": 69.9,
+    "hum_media": 70.2,
     "hum_max": 77.0,
     "hum_min": 65.0,
     "presion_med": 966.7,
@@ -8345,7 +8345,7 @@
     "hora_rafaga": "02:30",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 0.6,
-    "registros": 32
+    "grados_frio": 0.7,
+    "registros": 35
   }
 ]
