@@ -8312,17 +8312,17 @@
     "hum_media": 66.7,
     "hum_max": 87.0,
     "hum_min": 40.0,
-    "presion_med": 968.9,
+    "presion_med": 968.8,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1193.0,
     "et_mm": 3.64,
-    "viento_med": 2.9,
+    "viento_med": 2.8,
     "rafaga_max": 21.9,
     "hora_rafaga": "16:55",
     "dir_dom": "S",
     "grados_calor": 0.0,
-    "grados_frio": 5.7,
-    "registros": 266
+    "grados_frio": 5.8,
+    "registros": 269
   }
 ]
