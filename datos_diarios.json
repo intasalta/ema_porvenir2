@@ -8362,13 +8362,13 @@
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 234.0,
-    "et_mm": 0.11,
+    "et_mm": 0.13,
     "viento_med": 1.8,
     "rafaga_max": 18.3,
     "hora_rafaga": "06:10",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 2.7,
-    "registros": 101
+    "grados_frio": 2.8,
+    "registros": 104
   }
 ]
