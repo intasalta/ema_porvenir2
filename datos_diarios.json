@@ -8355,20 +8355,20 @@
     "hora_max": "01:35",
     "temp_min": 24.8,
     "hora_min": "06:50",
-    "hum_media": 67.7,
+    "hum_media": 67.6,
     "hum_max": 76.0,
     "hum_min": 57.0,
     "presion_med": 966.3,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 434.0,
-    "et_mm": 0.3,
-    "viento_med": 2.1,
+    "et_mm": 0.34,
+    "viento_med": 2.2,
     "rafaga_max": 18.3,
     "hora_rafaga": "06:10",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 3.1,
-    "registros": 116
+    "grados_frio": 3.2,
+    "registros": 119
   }
 ]
